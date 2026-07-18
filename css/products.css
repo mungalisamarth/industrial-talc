@@ -1,0 +1,268 @@
+/* /css/products.css
+   Products page layout polish that matches /css/styles.css
+*/
+
+/* Highlight active nav item */
+.products-page .nav__links a[aria-current="page"]{
+  background: #eef2f7;
+}
+
+/* Hero badge pills row */
+.products-page .badge-row{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:10px;
+  margin-top: 14px;
+}
+
+/* Keep intro copy width pleasant */
+.products-page .section__intro{
+  max-width: 900px;
+}
+
+/* SKU bands (adds separation between the two SKU blocks) */
+.products-page .product-stack{
+  display:grid;
+  gap: 14px;
+  margin-top: 18px;
+}
+
+.products-page .sku-band{
+  padding: 16px;
+  border-radius: var(--radius);
+}
+
+.products-page .sku-band--alt{
+  background: var(--bg2);
+  border: 1px solid var(--line);
+}
+
+/* SKU card */
+.products-page .sku-card{
+  background:#fff;
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--brand);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow2);
+  overflow:hidden;
+}
+
+.products-page .sku-card__head{
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-start;
+  gap: 12px;
+  padding: 16px 16px;
+  border-bottom: 1px solid var(--line);
+  background: linear-gradient(to bottom, #ffffff, #f5f7fa);
+}
+
+.products-page .sku-card__kicker{
+  display:inline-block;
+  font-size: 0.78rem;
+  letter-spacing: 0.14em;
+  color: #525862;
+  margin-bottom: 6px;
+}
+
+.products-page .sku-card__title{
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 1.18rem;
+  letter-spacing: -0.01em;
+  margin-bottom: 4px;
+  color: var(--ink);
+}
+
+.products-page .sku-card__tag{
+  color: var(--muted);
+}
+
+.products-page .sku-card__body{
+  padding: 14px 16px 16px;
+}
+
+.products-page .sku-card__desc{
+  color: var(--muted);
+  margin-bottom: 12px;
+  max-width: 1000px;
+}
+
+.products-page .sku-card__bullets{
+  padding-left: 18px;
+  margin: 10px 0 16px;
+}
+
+.products-page .sku-card__bullets li{
+  margin: 8px 0;
+  color: var(--muted);
+}
+
+.products-page .sku-card__bullets strong{
+  color: var(--text);
+}
+
+/* Specs grid */
+.products-page .spec-grid{
+  display:grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.products-page .spec-block{
+  background:#fff;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 14px;
+}
+
+.products-page .spec-block h4{
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 1.0rem;
+  margin-bottom: 10px;
+  color: var(--ink);
+}
+
+.products-page .spec-block h4:after{
+  content:"";
+  display:block;
+  width:30px;
+  height:3px;
+  background: var(--brand);
+  border-radius:2px;
+  margin-top: 10px;
+}
+
+/* Tables */
+.products-page .spec-table{
+  width:100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+.products-page .spec-table th,
+.products-page .spec-table td{
+  text-align:left;
+  padding: 10px 8px;
+  border-bottom: 1px solid var(--line);
+  vertical-align: top;
+}
+
+.products-page .spec-table th{
+  width: 56%;
+  font-weight: 600;
+  color: #1c2430;
+}
+
+.products-page .spec-table td{
+  color: var(--muted);
+}
+
+/* Packaging list */
+.products-page .spec-list{
+  padding-left: 18px;
+}
+
+.products-page .spec-list li{
+  margin: 8px 0;
+  color: var(--muted);
+}
+
+.products-page .spec-list strong{
+  color: var(--text);
+}
+
+/* Tip callout */
+.products-page .spec-note{
+  margin-top: 12px;
+  padding: 12px 12px;
+  border-radius: var(--radius);
+  background: var(--bg2);
+  border: 1px solid var(--line);
+  color: var(--muted);
+}
+
+/* Footer row under each SKU */
+.products-page .sku-card__foot{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+}
+
+.products-page .chip-row{
+  display:flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.products-page .chip{
+  display:inline-block;
+  padding:7px 10px;
+  border-radius: var(--radius);
+  background:#fff;
+  border:1px solid var(--line);
+  color:#2a3038;
+  font-size:0.86rem;
+}
+
+.products-page .sku-link{
+  color: var(--brand);
+  font-weight: 600;
+}
+
+.products-page .sku-link:hover{
+  text-decoration: underline;
+}
+
+/* Trust box */
+.products-page .trust-box{
+  margin-top: 18px;
+  background:#fff;
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--brand);
+  border-radius: var(--radius);
+  padding: 16px;
+  box-shadow: var(--shadow2);
+}
+
+.products-page .trust-title{
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 1.08rem;
+  margin-bottom: 8px;
+  color: var(--ink);
+}
+
+.products-page .trust-list{
+  padding-left: 18px;
+  color: var(--muted);
+}
+
+.products-page .trust-list li{
+  margin: 8px 0;
+}
+
+.products-page .trust-actions{
+  display:flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+/* Desktop */
+@media (min-width: 820px){
+  .products-page .spec-grid{
+    grid-template-columns: 1.1fr 1.1fr 0.9fr;
+    align-items:start;
+  }
+}
+
+/* Anchor jump offset under sticky nav */
+.products-page [id]{
+  scroll-margin-top: 86px;
+}
